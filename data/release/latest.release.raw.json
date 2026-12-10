@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 31348,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2024-12-07T11:16:49Z",
       "updated_at": "2024-12-07T11:16:50Z",
       "browser_download_url": "https://github.com/jart/jtckdint/releases/download/1.0/jtckdint.h"
