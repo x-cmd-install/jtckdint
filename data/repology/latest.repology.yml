@@ -3,4 +3,13 @@
   visiblename: jtckdint
   version: "1.0"
   origversion: null
-  status: unique
+  status: newest
+- repo: xrepo
+  srcname: jtckdint
+  visiblename: jtckdint
+  version: "1.0"
+  origversion: null
+  status: newest
+  summary: Checked addition, subtraction and multiplication for C and C++
+  licenses:
+    - ISC
